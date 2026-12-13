@@ -1,0 +1,91 @@
+/* Element Plus 主题色：改为墨色，让彩色的商品封面成为页面主角 */
+:root {
+  --el-color-primary: #1f2329;
+  --el-color-primary-light-3: #4a4f57;
+  --el-color-primary-light-5: #73787f;
+  --el-color-primary-light-7: #9da1a7;
+  --el-color-primary-light-8: #b3b6bb;
+  --el-color-primary-light-9: #e9eaec;
+  --el-color-primary-dark-2: #1a1d22;
+  --el-font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB',
+    'Microsoft YaHei', sans-serif;
+  --el-border-radius-base: 8px;
+
+  /* 项目自有变量 */
+  --color-ink: #1f2329;
+  --color-text: #646a73;
+  --color-muted: #8f959e;
+  --color-line: #e5e6eb;
+  --color-bg: #f5f6f8;
+  --color-price: #f0482c;
+  --color-price-bg: #fff3ef;
+  --shadow-card: 0 1px 2px rgba(31, 35, 41, 0.04), 0 8px 24px rgba(31, 35, 41, 0.08);
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--el-font-family);
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+button {
+  font-family: inherit;
+}
+
+/* 通用布局与样式 */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* 价格：等宽数字，避免数量变化时宽度抖动 */
+.price {
+  color: var(--color-price);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 760px) {
+  .container {
+    padding: 0 16px;
+  }
+}
