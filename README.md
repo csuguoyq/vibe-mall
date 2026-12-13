@@ -15,6 +15,18 @@
 | 购物车 | 加入购物车、修改数量、移除、清空、勾选结算；下架或售罄的商品不可结算 |
 | 订单 | 下单、模拟支付、取消订单、确认收货、订单列表与详情 |
 
+## 界面截图
+
+| 商品列表 | 分类筛选与排序 |
+| :---: | :---: |
+| ![商品列表](docs/screenshots/home.png) | ![分类筛选与排序](docs/screenshots/home-filter.png) |
+| **商品详情** | **登录** |
+| ![商品详情](docs/screenshots/product-detail.png) | ![登录](docs/screenshots/login.png) |
+| **购物车** | **确认订单** |
+| ![购物车](docs/screenshots/cart.png) | ![确认订单](docs/screenshots/checkout.png) |
+| **订单列表** | **订单详情** |
+| ![订单列表](docs/screenshots/orders.png) | ![订单详情](docs/screenshots/order-detail.png) |
+
 ## 快速开始
 
 环境要求：Node.js ≥ 22.5（`node:sqlite` 从该版本开始内置）。
@@ -42,6 +54,8 @@ pnpm start       # 仅启动后端，并托管构建后的前端：http://localh
 ## 目录结构
 
 ```text
+├── docs/
+│   └── screenshots/             # README 用到的界面截图
 ├── server/                      # 后端
 │   ├── src/
 │   │   ├── index.js             # 入口：初始化演示数据、启动服务
